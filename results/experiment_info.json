@@ -1,0 +1,6 @@
+{
+  "device": "mps:0",
+  "seed": 20260605,
+  "queries": 20,
+  "timing": "sum of measured stages, single-query encoding; no index build/model loading"
+}
